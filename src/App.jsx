@@ -203,15 +203,10 @@ export default App;  */
 import React from 'react';
 
 export default function App() {
-    // State to track if the alert is visible
     const [isAlertVisible, setIsAlertVisible] = React.useState(false);
-
-    // Function to show the warning
     function deleteHandler() {
         setIsAlertVisible(true);
     }
-
-    // Function to dismiss the warning
     function proceedHandler() {
         setIsAlertVisible(false);
     }
